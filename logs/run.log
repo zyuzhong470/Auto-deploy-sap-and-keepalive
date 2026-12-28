@@ -7667,3 +7667,6 @@ python: can't open file '/home/runner/work/Auto-deploy-sap-and-keepalive/Auto-de
 ===== RUN Mon Dec 28 00:15:27 UTC 2026 =====
 [2026-12-28 00:15:27] 🚀 启动 OKX 稳定版 v1
 [2026-12-28 00:15:27] ❌ 请设置环境变量 OKX_API_KEY, OKX_API_SECRET, OKX_API_PASSPHRASE
+===== RUN Mon Dec 28 06:59:11 UTC 2026 =====
+[2026-12-28 06:59:11] 🚀 启动 OKX 稳定版 v1
+[2026-12-28 06:59:11] ❌ 请设置环境变量 OKX_API_KEY, OKX_API_SECRET, OKX_API_PASSPHRASE
